@@ -1,0 +1,123 @@
+/* Fondo con degradado */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Contenedor principal estilo tarjeta */
+.container {
+  background: #fff;
+  padding: 25px 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 360px;
+  animation: aparecer 0.6s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 24px;
+  color: #333;
+}
+
+/* Estilos de formulario */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #555;
+}
+
+input {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 6px rgba(108, 99, 255, 0.4);
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#calcular {
+  background: linear-gradient(135deg, #6c63ff, #48c6ef);
+}
+
+#calcular:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.4);
+}
+
+.reset {
+  background: linear-gradient(135deg, #ff5858, #f857a6);
+}
+
+.reset:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 88, 88, 0.4);
+}
+
+/* Resultado */
+#resultado {
+  margin-top: 25px;
+  text-align: center;
+}
+
+#resultado h2 {
+  color: #444;
+}
+
+#promedio {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  transition: all 0.4s ease;
+}
